@@ -16,11 +16,6 @@ export const createForm = (schema) => {
       tag.appendChild(text);
     }
 
-    // Si los datos estan en el array
-    if (t.dataKey) {
-      let text = document.createTextNode(el[t.dataKey]);
-      tag.appendChild(text);
-    }
 
     const parent = document.getElementById(t.parentNode);
 

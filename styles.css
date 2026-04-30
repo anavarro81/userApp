@@ -225,11 +225,16 @@ button {
     margin: 0 auto;
   }
 
+  .form-container {
+    min-height: auto;
+  }
+
   .user-grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: 18px;
     width: 100%;
-    margin: 0 auto;
+    align-items: start;
+    align-content: start;
   }
 }

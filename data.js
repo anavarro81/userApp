@@ -23,7 +23,7 @@ export const formTags = [
 
   {
     tag: "label",
-    attributes: [{ name: "for", value: "Nombre completo" }],
+    attributes: [{ name: "for", value: "fullName" }],
     textNode: "Nombre completo",
     parentNode: "form-group-1",
   },
